@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header-container">
+        <div class="logo-name">
+            <img src="images/about-logo.png" alt="Company logo">
+            <header class="company-name">Alma Enterprise, Inc.</header>
+        </div> <!-- End of logo-name -->
+        <div class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> <!-- End of nav -->
+    </div> <!-- End of header -->
+
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Have a question about our residential or commercial cleaning services, or want to schedule a call or
+            walkthrough in Des Moines? Send us a note below with your name, email, and a few details about your space.
+            We'll follow up personally and help you find the right next step.</p>
+
+        <form id="contact-form">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="6" required></textarea><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div> <!-- End of content -->
+
+    <div class="footer">
+        <p>&copy; Alma Enterprise, Inc.</p>
+        <p>All rights reserved.</p>
+        <span id="year"></span>
+        <script>document.getElementById("year").innerText = new Date().getFullYear();</script>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> <!-- End of footer-nav -->
+    </div> <!-- End of footer -->
+</body>
+
+</html>

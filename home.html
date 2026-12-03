@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header-container">
+        <div class="logo-name">
+            <img src="images/about-logo.png" alt="Company logo">
+            <header class="company-name">Alma Enterprise, Inc.</header>
+        </div> <!-- End of logo-name -->
+        <div class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> <!-- End of nav -->
+    </div> <!-- End of header -->
+
+    <div class="content">
+        <div class="slideshow">
+            <div class="slide">
+                <img src="images/res1.png" alt="Residential Project 1">
+            </div>
+            <div class="slide">
+                <img src="images/res2.png" alt="Residential Project 2">
+            </div>
+            <div class="slide">
+                <img src="images/res3.png" alt="Residential Project 3">
+            </div>
+        </div> <!-- End of slideshow -->
+        <div class="slideshow-btns">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div> <!-- End of slideshow buttons -->
+        <br>
+        <p>Keeping up with a busy household or managing a thriving business leaves little time for deep cleaning—that’s
+            where Alma Enterprise, Inc. comes in. We provide reliable residential and commercial cleaning services
+            designed around your routine, using trusted methods and careful attention to every room. Walk into a space
+            that looks, feels, and smells spotless without lifting a finger.</p><br>
+
+        <div class="review-cards">
+            <div class="card">
+                <img src="images/person1.png" alt="customer">
+                <h3>John Doe</h3>
+                <h3><em>5/5</em></h3>
+                <p>"Alma Enterprise did a fantastic job! My office has never looked better."</p>
+            </div>
+            <div class="card">
+                <img src="images/person2.png" alt="customer">
+                <h3>Jane Smith</h3>
+                <h3><em>5/5</em></h3>
+                <p>"Alma Enterprise exceeded my expectations! The team was professional and detail-oriented."</p>
+            </div>
+            <div class="card">
+                <img src="images/person3.png" alt="customer">
+                <h3>Michael Johnson</h3>
+                <h3><em>5/5</em></h3>
+                <p>"Alma Enterprise did a fantastic job! My office has never looked better."</p>
+            </div>
+            <div class="card">
+                <img src="images/person4.png" alt="customer">
+                <h3>Emily Davis</h3>
+                <h3><em>5/5</em></h3>
+                <p>"Alma Enterprise transformed my home! Highly recommend."</p>
+            </div>
+        </div> <!-- End of review cards -->
+    </div> <!-- end of content-->
+
+    <div class="footer">
+        <p>&copy; Alma Enterprise, Inc.</p>
+        <p>All rights reserved.</p>
+        <span id="year"></span>
+        <script>document.getElementById("year").innerText = new Date().getFullYear();</script>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> <!-- End of footer-nav -->
+    </div> <!-- End of footer -->
+
+    <script>
+        const slides = document.querySelectorAll(".slide");
+        const dots = document.querySelectorAll(".dot");
+
+        function currentSlide(n) {
+            slides.forEach((slide, i) => {
+                slide.style.display = i === n - 1 ? "block" : "none";
+                dots[i].classList.toggle("active", i === n - 1);
+            });
+        }
+        currentSlide(1);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header-container">
+        <div class="logo-name">
+            <img src="images/about-logo.png" alt="Company logo">
+            <header class="company-name">Alma Enterprise, Inc.</header>
+        </div> <!-- End of logo-name -->
+        <div class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> <!-- End of nav -->
+    </div> <!-- End of header -->
+
+    <div class="content">
+        <h2>Residential Cleaning Services</h2>
+        <p>A Cleaner Home Without the Stress. Your home should be a place to relax and recharge, not spend your free
+            time catching up on chores. Alma
+            Enterprises, Inc. offers dependable residential cleaning across Des Moines tailored to your household, your
+            schedule, and the rooms that matter most. From routine upkeep to deeper refreshes, we treat every home with
+            care, respect, and consistency you can count on.</p>
+
+        <div class="cleaning-pngs">
+            <img src="images/broom.png" alt="broom">
+            <img src="images/bucket.png" alt="bucket with soapy water">
+            <img src="images/soap.png" alt="soap and cleaning detergent">
+        </div> <!-- End of cleaning-pngs -->
+
+        <div class="services">
+            <div class="columns">
+                <h2>Residential Services</h2>
+                <ul>
+                    <li>Regular House Cleaning ~ $200</li>
+                    <li>Deep Cleaning Services ~ $300</li>
+                    <li>Move-In/Move-Out Cleaning ~ $450</li>
+                    <li>Post-Construction Cleaning ~ $350</li>
+                    <li>Green Cleaning Options ~ $350</li>
+                </ul>
+            </div> <!-- End of columns -->
+
+            <div class="columns">
+                <h2>Additional Services</h2>
+                <ul>
+                    <li>Window Washing ~ $150</li>
+                    <li>Carpet Cleaning ~ $200</li>
+                    <li>Upholstery Cleaning ~ $250</li>
+                    <li>Pet Cleaning ~ $150</li>
+                </ul>
+            </div> <!-- End of columns -->
+        </div> <!-- End of services -->
+
+        <div class="estimator">
+            <h2>Residential Cleaning Estimator</h2>
+            <p>Start here for a rough estimate based on your space and selected services. Since every property is
+                unique, consider this a starting point rather than a set price—we're happy to talk through the details
+                over the phone or visit in person to give you a closer quote.</p>
+
+            <form class="column" id="cleaning-estimator">
+                <label for="square-footage">Square Footage:</label><br>
+                <input type="text" id="square-footage" name="square-footage" required><br>
+
+                <label for="cleaning-type">Type of Cleaning:</label><br>
+                <select id="cleaning-type" name="cleaning-type" required>
+                    <option value="regular">Regular Cleaning ~ $200</option>
+                    <option value="deep">Deep Cleaning ~ $300</option>
+                    <option value="move-in">Move-In/Move-Out Cleaning ~ $450</option>
+                    <option value="post-construction">Post-Construction Cleaning ~ $350</option>
+                    <option value="green">Green Cleaning ~ $350</option>
+                </select>
+                <br>
+                <button type="submit">Get Estimate</button>
+            </form>
+            <div class="estimate-result">
+                <h3>Estimated Cost:</h3>
+                <p id="estimated-cost"></p>
+            </div>
+        </div>
+    </div> <!-- End of content -->
+
+    <div class="footer">
+        <p>&copy; Alma Enterprise, Inc.</p>
+        <p>All rights reserved.</p>
+        <span id="year"></span>
+        <script>document.getElementById("year").innerText = new Date().getFullYear();</script>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="commercial.html">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+        </div> <!-- End of footer-nav -->
+    </div> <!-- End of footer -->
+</body>
+
+</html>
